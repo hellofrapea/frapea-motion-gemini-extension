@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "frapea-motion": {
+      "serverUrl": "https://motion.frapea.com/mcp"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "frapea-motion",
+  "displayName": "Frapea Motion",
+  "version": "1.1.0",
+  "description": "Animated motion graphics made from code: the agent writes the animation, your browser renders it live, and you export a video. Free.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Make a 5-second animated title that says 'Morning Coffee', 16:9",
+    "Create a lower third: name 'Alex Rivera', role 'Product designer', brand color #FF5A1F",
+    "Make a 15-second explainer scene with three steps: Upload, Edit, Export"
+  ],
+  "author": {
+    "name": "Frapea",
+    "url": "https://frapea.com"
+  },
+  "homepage": "https://motion.frapea.com/connect",
+  "repository": "https://github.com/hellofrapea/frapea-motion-gemini-extension",
+  "keywords": [
+    "motion-graphics",
+    "animation",
+    "video",
+    "titles",
+    "lower-thirds",
+    "explainer",
+    "react"
+  ]
+}

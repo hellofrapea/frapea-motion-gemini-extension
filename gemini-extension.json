@@ -1,6 +1,6 @@
 {
   "name": "frapea-motion",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Animated motion graphics made from code: Gemini writes the animation, your browser renders it live, and you export a video.",
   "contextFileName": "GEMINI.md",
   "mcpServers": {
